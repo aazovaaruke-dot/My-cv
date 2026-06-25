@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My cv</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+color:white;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#081020;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#3b82f6;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+cursor:pointer;
+}
+
+nav ul li a:hover{
+color:#3b82f6;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+flex-wrap:wrap;
+}
+
+.hero-text{max-width:500px;}
+
+.hero h1{font-size:60px;margin-bottom:20px;}
+
+.hero span{color:#3b82f6;}
+
+.hero p{color:#bdbdbd;line-height:1.6;margin-bottom:25px;}
+
+.btn{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin-right:10px;
+background:#2563eb;
+color:white;
+}
+
+.hero img{
+width:500px;
+max-width:100%;
+border-radius:20px;
+box-shadow:0 0 30px #2563eb;
+}
+
+/* SECTIONS */
+section{
+padding:60px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin:50px 0 30px;
+}
+
+/* ABOUT */
+.about-box{
+background:#0d1326;
+padding:25px;
+border-radius:15px;
+line-height:1.6;
+border:1px solid #1f2937;
+}
+
+/* COURSES */
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.course{
+background:#0d1326;
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.course:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #3b82f6;
+}
+
+.course img{
+width:100px;
+height:100px;
+object-fit:contain;
+}
+
+/* PROJECT BUTTON */
+.project-big{
+display:block;
+width:350px;
+padding:25px;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+text-decoration:none;
+border-radius:16px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.5);
+margin:20px auto;
+font-size:20px;
+transition:0.3s;
+}
+
+.project-big:hover{
+transform:scale(1.05);
+background:linear-gradient(135deg,#1e293b,#334155);
+}
+
+/* EXTRA */
+.extra-box{
+background:#0d1326;
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+/* INPUT & BUTTON */
+input{
+width:100%;
+padding:10px;
+border-radius:8px;
+border:none;
+margin:10px 0;
+}
+
+button{
+padding:8px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+background:#2563eb;
+color:white;
+margin:3px;
+}
+
+button:hover{
+background:#3b82f6;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+background:#081020;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="logo">My cv</div>
+
+<ul>
+<li><a href="#home">Башкы бет</a></li>
+<li><a href="#courses">Курстар</a></li>
+<li><a href="#about">Мен жөнүндө</a></li>
+<li><a href="#extra">Инструменттер</a></li>
+<li><a href="#contact">Байланыш</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-text">
+<h1>Келечегиңди <span>IT менен</span> кур!</h1>
+<p>Практикалык окуу жана долбоорлор аркылуу IT үйрөн.</p>
+<button class="btn">Баштоо</button>
+</div>
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800">
+</section>
+
+<!-- ABOUT -->
+<h2 class="section-title">Мен жөнүндө</h2>
+<section id="about">
+<div class="about-box">
+<p><b>Аты-жөнү:</b> Айжарык</p>
+<p>Мен веб иштеп чыгуу үйрөнүп жатам.</p>
+<p><b>Көндүмдөр:</b> HTML, CSS, JavaScript</p>
+</div>
+</section>
+
+<!-- COURSES -->
+<h2 class="section-title">Курстар</h2>
+<section id="courses">
+<div class="course-grid">
+
+<div class="course">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732212.png">
+<h3>HTML</h3>
+</div>
+
+<div class="course">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
+<h3>CSS</h3>
+</div>
+
+<div class="course">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+<h3>JavaScript</h3>
+</div>
+
+<div class="course">
+<img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png">
+<h3>React</h3>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECT -->
+<a class="project-big" href="https://share.gemini.google/hoX0CFjKzLNv" target="_blank">
+📄 Менин проектим
+</a>
+
+<!-- EXTRA -->
+<h2 class="section-title">Инструменттер</h2>
+<section id="extra">
+
+<div class="course-grid">
+
+<!-- CALCULATOR -->
+<div class="course">
+<h3>🧮 Калькулятор</h3>
+<input id="calc">
+
+<button onclick="add('7')">7</button>
+<button onclick="add('8')">8</button>
+<button onclick="add('9')">9</button>
+<button onclick="add('+')">+</button><br>
+
+<button onclick="add('4')">4</button>
+<button onclick="add('5')">5</button>
+<button onclick="add('6')">6</button>
+<button onclick="add('-')">-</button><br>
+
+<button onclick="add('1')">1</button>
+<button onclick="add('2')">2</button>
+<button onclick="add('3')">3</button>
+<button onclick="add('*')">*</button><br>
+
+<button onclick="add('0')">0</button>
+<button onclick="clearCalc()">C</button>
+<button onclick="result()">=</button>
+<button onclick="add('/')">/</button>
+</div>
+
+<!-- TIMER -->
+<div class="course">
+<h3>⏱ Таймер</h3>
+<h2 id="time">00:00</h2>
+
+<button onclick="startTimer()">Старт</button>
+<button onclick="stopTimer()">Стоп</button>
+<button onclick="resetTimer()">Reset</button>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<h2 class="section-title">Байланыш</h2>
+<section id="contact">
+<div class="about-box">
+<p>Email: aijarik08@mail.com</p>
+<p>Телефон: +996 704 835 854</p>
+</div>
+</section>
+
+<footer>
+© 2026 My CV
+</footer>
+
+<script>
+let timer;
+let sec = 0;
+
+// CALC
+function add(val){
+document.getElementById("calc").value += val;
+}
+
+function clearCalc(){
+document.getElementById("calc").value = "";
+}
+
+function result(){
+try{
+document.getElementById("calc").value =
+eval(document.getElementById("calc").value);
+}catch{
+alert("Ката!");
+}
+}
+
+// TIMER
+function startTimer(){
+if(timer) return;
+timer = setInterval(()=>{
+sec++;
+let m = String(Math.floor(sec/60)).padStart(2,'0');
+let s = String(sec%60).padStart(2,'0');
+document.getElementById("time").innerText = m+":"+s;
+},1000);
+}
+
+function stopTimer(){
+clearInterval(timer);
+timer = null;
+}
+
+function resetTimer(){
+stopTimer();
+sec = 0;
+document.getElementById("time").innerText = "00:00";
+}
+</script>
+
+</body>
+</html>
